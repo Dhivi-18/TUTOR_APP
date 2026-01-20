@@ -1,0 +1,8 @@
+{
+  "name": "Lumina AI Tutor",
+  "description": "A professional and formal landing page for a state-of-the-art AI tutoring platform, featuring real-time AI demo capabilities.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
